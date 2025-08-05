@@ -1,0 +1,52 @@
+.csv-upload-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .csv-upload-button {
+    position: relative;
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #b6f9f2;
+    color: rgb(5, 5, 5);
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .csv-upload-button:hover {
+    background-color: #87c5bb;
+    transform: translateY(-2px);
+  }
+  
+  .csv-upload-button:active {
+    transform: translateY(2px);
+  }
+  
+  .csv-upload-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  
+  .csv-upload-success {
+    font-size: 14px;
+    color: #388e3c;
+    font-weight: bold;
+  }
+  
+  .csv-upload-error {
+    font-size: 14px;
+    color: #d12216;
+    font-weight: bold;
+  }
+  
